@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Eye Need a Break is a simple Mac menu bar app for small, seamless eye and standing breaks.">
+<title>Eye Need a Break — Small, seamless breaks for a healthier day</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="container nav" aria-label="Main navigation">
+    <a class="brand" href="#"><span class="mark"><img src="mark.png" alt=""></span>Eye Need a Break</a>
+    <span class="mac">Made for macOS</span>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-layout">
+      <div>
+        <h1>Eye Need<br><span>a Break</span></h1>
+        <p class="headline">Small, seamless breaks for a healthier day.</p>
+        <p class="description">A simple menu bar app that reminds you to rest your eyes and stand up, helping you build healthier habits without disrupting your flow.</p>
+        <button type="button" class="button" disabled>Download for Mac</button>
+        <p class="release-note">Coming soon</p>
+      </div>
+      <div class="preview-wrap">
+        <div class="preview-tabs" role="group" aria-label="Choose app preview">
+          <button class="preview-tab" type="button" aria-pressed="true" aria-controls="reminder-preview" data-preview="reminder-preview">Reminders</button>
+          <button class="preview-tab" type="button" aria-pressed="false" aria-controls="statistics-preview" data-preview="statistics-preview">Statistics</button>
+        </div>
+      <div class="demo" id="reminder-preview" aria-label="Illustration of the eye break reminder and menu bar settings">
+        <div class="desktop">
+          <div class="menubar"><span>Finder&nbsp;&nbsp; File&nbsp;&nbsp; Edit&nbsp;&nbsp; View</span><span class="system"><img src="mark.png" alt=""><span>◒</span><span>9:41</span></span></div>
+          <div class="menu">
+            <div class="menu-section">
+              <div class="menu-head"><span class="app-icon"><img src="mark.png" alt=""></span>Eye Need a Break<span class="spacer"></span><span class="tag">On</span></div>
+              <div class="status-row"><span>Look away in 19 min</span><span>Effort: <span class="tag">Good</span></span></div>
+              <div class="status-row"><span>Stand up in 42 min</span><span>Effort: <span class="tag peach">Fair</span></span></div>
+            </div>
+            <div class="menu-section"><b>Reminder style</b><div class="segment"><span>Alert</span><span>Notification</span></div></div>
+            <div class="menu-section"><div class="menu-action">Look away <span class="switch"></span></div><div class="setting-row">Every 20⌄ min <span>↶ Reset</span></div><div class="setting-row">For 20⌄ sec <span>Test</span></div></div>
+            <div class="menu-section"><div class="menu-action">Stand up <span class="switch"></span></div><div class="setting-row">Every 60⌄ min <span>↶ Reset</span></div><div class="setting-row">For 20⌄ sec <span>Test</span></div></div>
+            <div class="menu-section"><div class="menu-action">Pause reminders <span>⌄</span></div><div class="setting-row">Launch at login <span class="switch"></span></div><div class="setting-row">Statistics <span>›</span></div></div>
+          </div>
+          <div class="alert">
+            <div class="dual-timer" role="img" aria-label="Eye break: 12 seconds left; standing break: 16 seconds left">
+              <div class="timer-inner"><div class="timer-center"><img src="mark.png" alt=""></div></div>
+            </div>
+            <strong>Take a break</strong>
+            <div class="timer-labels"><div><i></i>Look away <b>12s</b></div><div><i></i>Stand up <b>16s</b></div></div>
+            <span class="end">End Early</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="stats" id="statistics-preview" hidden aria-label="Illustrative break statistics">
+        <h3>Your break history</h3>
+        <div class="stats-sub">Today · Eye breaks</div>
+        <div class="metricrow"><div><small>Completed</small><b class="blue">9</b></div><div><small>Ended early</small><b>1</b></div><div><small>Completion</small><b>90%</b></div></div>
+        <div class="progress"><i style="width:90%"></i></div>
+        <div class="stats-sub">Standing breaks</div>
+        <div class="metricrow"><div><small>Completed</small><b class="green">4</b></div><div><small>Ended early</small><b>1</b></div><div><small>Completion</small><b>80%</b></div></div>
+        <div class="progress green"><i style="width:80%"></i></div>
+        <hr><div class="stats-sub">3-day adherence</div>
+        <div class="score-line">Eye breaks <b>90%</b><span class="tag">Excellent</span></div>
+        <div class="score-line">Standing breaks <b>83%</b><span class="tag">Good</span></div>
+        <hr><div class="calendar-title"><span>December</span><span aria-hidden="true" style="color:#9093a3">‹ &nbsp; ›</span></div>
+        <div class="cal" id="calendar"></div>
+        <div class="legend"><span>Eye breaks</span><span>Standing breaks</span></div>
+
+     
+    </div>
+  </section>
+  <section class="features" aria-label="App features">
+    <div class="container feature-grid">
+      <article class="feature">
+        <span class="feature-icon"><img src="mark.png" alt=""></span>
+        <div><h2>Look away</h2><p>Take a moment to rest your eyes, with customizable intervals and durations.</p></div>
+      </article>
+      <article class="feature">
+        <span class="feature-icon stand" aria-hidden="true">↑</span>
+        <div><h2>Stand up</h2><p>Set independent reminders to get up, stretch and move.</p></div>
+      </article>
+      <article class="feature">
+        <span class="feature-icon rings" aria-hidden="true"><span class="outer-ring"><span class="ring-space"><span class="inner-ring"></span></span></span></span>
+        <div><h2>See your progress</h2><p>Track completed breaks and build consistency with monthly activity rings.</p></div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="support">
+  <div class="container support-layout">
+    <p>Enjoying Eye Need a Break? Support its development.</p>
+    <div class="support-action">
+      <button class="coffee" disabled type="button"><span aria-hidden="true">☕</span> Buy me a coffee</button>
+      <span class="support-note">Coming soon</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
