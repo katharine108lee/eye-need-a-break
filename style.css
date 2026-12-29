@@ -17,72 +17,21 @@
 .button:hover{background:var(--blue-dark)}.coffee:hover{border-color:var(--blue);color:var(--blue)}.release-note a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){.hero-layout{gap:30px;grid-template-columns:1fr 1.15fr}}
 @media(max-width:760px){.hero-layout{grid-template-columns:1fr;gap:24px}.preview-wrap{max-width:470px}}
-/* Real app screenshots; leaves existing site and download links unchanged. */
+
+/* Equal square previews, with no cropping or artificial desktop background. */
+.preview-wrap{width:100%;max-width:490px;min-width:0;margin-inline:auto;}
 .preview-wrap .real-preview {
-    height: clamp(420px, 43vw, 510px);
-    min-height: 0;
-    padding: 0;
-    position: relative;
-    overflow: hidden;
-    border: 1px solid #dce2f7;
-    border-radius: 20px;
-    background: #dbe4ff;
-    box-shadow: 0 16px 44px #343e7218;
+    width:100%;
+    aspect-ratio:1;
+    min-height:0;
+    position:relative;
+    overflow:hidden;
+    border:1px solid #dce2f7;
+    border-radius:20px;
+    background:#f2f5fd;
+    box-shadow:0 16px 44px #343e7218;
 }
-.preview-wrap .real-preview[hidden] { display: none !important; }
-.real-preview .menu-shot {
-    position: absolute;
-    top: 0;
-    right: 0;
-    height: 100%;
-    width: 78%;
-    display: block;
-}
-.real-preview .menu-shot img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: top right;
-}
-.real-preview .countdown-shot {
-    position: absolute;
-    left: 2.5%;
-    bottom: 3.5%;
-    width: 43%;
-    display: block;
-    border-radius: 12px;
-    overflow: hidden;
-}
-.real-preview .countdown-shot img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-.real-preview.stats {
-    display: grid;
-    place-items: center;
-    max-height: none;
-    background: #f2f5fd;
-}
-.real-preview .stats-shot {
-    display: block;
-    width: 100%;
-    height: 100%;
-    min-height: 0;
-}
-.real-preview .stats-shot img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: center;
-}
-.real-preview a:focus-visible { outline-offset: -4px; }
-.preview-caption {
-    text-align: center;
-    font-size: .76rem;
-    color: #646779;
-}
-@media(max-width:600px) {
-    .preview-wrap .real-preview { height: clamp(390px, 115vw, 510px); }
-}
+.preview-wrap .real-preview[hidden]{display:none!important}
+.real-preview .screenshot-link{display:block;width:100%;height:100%;cursor:zoom-in;}
+.real-preview .screenshot-link img{display:block;width:100%;height:100%;object-fit:contain;}
+.real-preview .screenshot-link:focus-visible{outline-offset:-4px;}
