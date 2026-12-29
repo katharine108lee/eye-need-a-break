@@ -21,55 +21,29 @@
         <h1>Eye Need<br><span>a Break</span></h1>
         <p class="headline">Small, seamless breaks for a healthier day.</p>
         <p class="description">A simple menu bar app that reminds you to rest your eyes and stand up, helping you build healthier habits without disrupting your flow.</p>
-        <button type="button" class="button" disabled>Download for Mac</button>
-        <p class="release-note">Coming soon</p>
+        <a class="button" href="https://github.com/katharine108lee/eye-need-a-break/releases/latest/download/EyeNeedABreak.zip">Download for Mac</a>
+        <p class="release-note"><a href="https://github.com/katharine108lee/eye-need-a-break/releases">All releases</a></p>
       </div>
       <div class="preview-wrap">
         <div class="preview-tabs" role="group" aria-label="Choose app preview">
           <button class="preview-tab" type="button" aria-pressed="true" aria-controls="reminder-preview" data-preview="reminder-preview">Reminders</button>
           <button class="preview-tab" type="button" aria-pressed="false" aria-controls="statistics-preview" data-preview="statistics-preview">Statistics</button>
         </div>
-      <div class="demo" id="reminder-preview" aria-label="Illustration of the eye break reminder and menu bar settings">
-        <div class="desktop">
-          <div class="menubar"><span>Finder&nbsp;&nbsp; File&nbsp;&nbsp; Edit&nbsp;&nbsp; View</span><span class="system"><img src="mark.png" alt=""><span>◒</span><span>9:41</span></span></div>
-          <div class="menu">
-            <div class="menu-section">
-              <div class="menu-head"><span class="app-icon"><img src="mark.png" alt=""></span>Eye Need a Break<span class="spacer"></span><span class="tag">On</span></div>
-              <div class="status-row"><span>Look away in 19 min</span><span>Effort: <span class="tag">Good</span></span></div>
-              <div class="status-row"><span>Stand up in 42 min</span><span>Effort: <span class="tag peach">Fair</span></span></div>
-            </div>
-            <div class="menu-section"><b>Reminder style</b><div class="segment"><span>Alert</span><span>Notification</span></div></div>
-            <div class="menu-section"><div class="menu-action">Look away <span class="switch"></span></div><div class="setting-row">Every 20⌄ min <span>↶ Reset</span></div><div class="setting-row">For 20⌄ sec <span>Test</span></div></div>
-            <div class="menu-section"><div class="menu-action">Stand up <span class="switch"></span></div><div class="setting-row">Every 60⌄ min <span>↶ Reset</span></div><div class="setting-row">For 20⌄ sec <span>Test</span></div></div>
-            <div class="menu-section"><div class="menu-action">Pause reminders <span>⌄</span></div><div class="setting-row">Launch at login <span class="switch"></span></div><div class="setting-row">Statistics <span>›</span></div></div>
-          </div>
-          <div class="alert">
-            <div class="dual-timer" role="img" aria-label="Eye break: 12 seconds left; standing break: 16 seconds left">
-              <div class="timer-inner"><div class="timer-center"><img src="mark.png" alt=""></div></div>
-            </div>
-            <strong>Take a break</strong>
-            <div class="timer-labels"><div><i></i>Look away <b>12s</b></div><div><i></i>Stand up <b>16s</b></div></div>
-            <span class="end">End Early</span>
-          </div>
+        <div class="demo real-preview" id="reminder-preview" aria-label="App reminder screenshots">
+          <a class="menu-shot" href="reminders.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size menu screenshot">
+            <img src="reminders.webp" alt="Eye Need a Break menu bar settings for eye and standing breaks">
+          </a>
+          <a class="countdown-shot" href="countdown.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size countdown screenshot">
+            <img src="countdown.webp" alt="Eye break alert with a countdown ring and End Early button">
+          </a>
         </div>
-        
+        <div class="stats real-preview" id="statistics-preview" hidden aria-label="App statistics screenshot with sample data">
+          <a class="stats-shot" href="statistics.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size statistics screenshot">
+            <img src="statistics.webp" alt="Break history with example completion counts, three-day adherence, and monthly activity rings">
+          </a>
+        </div>
+        <p class="preview-caption">App screenshots · Statistics use example data</p>
       </div>
-      <div class="stats" id="statistics-preview" hidden aria-label="Illustrative break statistics">
-        <h3>Your break history</h3>
-        <div class="stats-sub">Today · Eye breaks</div>
-        <div class="metricrow"><div><small>Completed</small><b class="blue">9</b></div><div><small>Ended early</small><b>1</b></div><div><small>Completion</small><b>90%</b></div></div>
-        <div class="progress"><i style="width:90%"></i></div>
-        <div class="stats-sub">Standing breaks</div>
-        <div class="metricrow"><div><small>Completed</small><b class="green">4</b></div><div><small>Ended early</small><b>1</b></div><div><small>Completion</small><b>80%</b></div></div>
-        <div class="progress green"><i style="width:80%"></i></div>
-        <hr><div class="stats-sub">3-day adherence</div>
-        <div class="score-line">Eye breaks <b>90%</b><span class="tag">Excellent</span></div>
-        <div class="score-line">Standing breaks <b>83%</b><span class="tag">Good</span></div>
-        <hr><div class="calendar-title"><span>December</span><span aria-hidden="true" style="color:#9093a3">‹ &nbsp; ›</span></div>
-        <div class="cal" id="calendar"></div>
-        <div class="legend"><span>Eye breaks</span><span>Standing breaks</span></div>
-
-     
     </div>
   </section>
   <section class="features" aria-label="App features">
@@ -93,8 +67,7 @@
   <div class="container support-layout">
     <p>Enjoying Eye Need a Break? Support its development.</p>
     <div class="support-action">
-      <button class="coffee" disabled type="button"><span aria-hidden="true">☕</span> Buy me a coffee</button>
-      <span class="support-note">Coming soon</span>
+      <a class="coffee" href="https://ko-fi.com/eyeneedabreak" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☕</span> Buy me a coffee</a>
     </div>
   </div>
 </footer>
